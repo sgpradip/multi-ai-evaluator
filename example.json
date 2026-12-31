@@ -1,0 +1,29 @@
+[
+  {
+    "prompt": "Which city is the capital of Australia? Reply with only its name.",
+    "expected": "Canberra",
+    "responses": {
+      "Demo A": "canberra",
+      "Demo B": "Sydney",
+      "Demo C": "Canberra"
+    }
+  },
+  {
+    "prompt": "Extract the item and quantity from '3 red pens' as a JSON object with keys item and quantity.",
+    "expected": {"item": "red pens", "quantity": 3},
+    "responses": {
+      "Demo A": "{\"quantity\":3,\"item\":\"red pens\"}",
+      "Demo B": "{\"item\":\"red pens\",\"quantity\":3}",
+      "Demo C": "{\"item\":\"red pens\",\"quantity\":\"3\"}"
+    }
+  },
+  {
+    "prompt": "A train leaves at 23:50 and travels 35 minutes. Give only the arrival time in HH:MM format.",
+    "expected": "00:25",
+    "responses": {
+      "Demo A": ["00:25", "00:25"],
+      "Demo B": ["00:25", "00:25"],
+      "Demo C": ["00:25", "00:35"]
+    }
+  }
+]
